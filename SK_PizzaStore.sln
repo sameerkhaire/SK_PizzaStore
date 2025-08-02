@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EPizzaHUb.Core", "EPizzaHUb.Core\EPizzaHUb.Core.csproj", "{C5FCECBC-EFB5-4E78-A222-0BB6AB8BCA47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EPIZZAHUB.Model", "EPIZZAHUB.Model\EPIZZAHUB.Model.csproj", "{5484D601-B027-4007-A2E0-FC45362BE705}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EPIZZAHUB.Repository", "EPIZZAHUB.Repository\EPIZZAHUB.Repository.csproj", "{ADBF5590-3447-4781-A8A4-FADF3DA3C49A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EPIZZAHUB.Services", "EPIZZAHUB.Services\EPIZZAHUB.Services.csproj", "{804993B8-87C3-4DDE-8E0D-9E536F3D11FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EPIZZAHUB.UI", "EPIZZAHUB.UI\EPIZZAHUB.UI.csproj", "{3D6FEFE4-2C77-4CE8-BF37-EC81AABA0D68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C5FCECBC-EFB5-4E78-A222-0BB6AB8BCA47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5FCECBC-EFB5-4E78-A222-0BB6AB8BCA47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5FCECBC-EFB5-4E78-A222-0BB6AB8BCA47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5FCECBC-EFB5-4E78-A222-0BB6AB8BCA47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5484D601-B027-4007-A2E0-FC45362BE705}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5484D601-B027-4007-A2E0-FC45362BE705}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5484D601-B027-4007-A2E0-FC45362BE705}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5484D601-B027-4007-A2E0-FC45362BE705}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ADBF5590-3447-4781-A8A4-FADF3DA3C49A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ADBF5590-3447-4781-A8A4-FADF3DA3C49A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ADBF5590-3447-4781-A8A4-FADF3DA3C49A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ADBF5590-3447-4781-A8A4-FADF3DA3C49A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{804993B8-87C3-4DDE-8E0D-9E536F3D11FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{804993B8-87C3-4DDE-8E0D-9E536F3D11FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{804993B8-87C3-4DDE-8E0D-9E536F3D11FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{804993B8-87C3-4DDE-8E0D-9E536F3D11FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D6FEFE4-2C77-4CE8-BF37-EC81AABA0D68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D6FEFE4-2C77-4CE8-BF37-EC81AABA0D68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D6FEFE4-2C77-4CE8-BF37-EC81AABA0D68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D6FEFE4-2C77-4CE8-BF37-EC81AABA0D68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C722139D-42C4-4CAD-8E49-092224CAD87F}
+	EndGlobalSection
+EndGlobal
