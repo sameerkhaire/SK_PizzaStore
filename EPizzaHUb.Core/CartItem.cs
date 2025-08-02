@@ -21,5 +21,6 @@ namespace EPizzaHUb.Core
         public virtual Cart Cart { get; set; }
 
         public virtual Item Item { get; set; }
+
     }
 }
